@@ -1,0 +1,15 @@
+{
+  "note": "Example prices in USD per user per month. Replace with your real licence prices before quoting savings.",
+  "domain": "example.com",
+  "inactiveDays": 90,
+  "defaultLicence": "BusinessStandard",
+  "licences": {
+    "BusinessStandard": { "monthlyCost": 12.50 },
+    "BusinessPremium":  { "monthlyCost": 22.00 }
+  },
+  "departmentLicences": {
+    "IT": "BusinessPremium",
+    "Finance": "BusinessStandard",
+    "Programmes": "BusinessStandard"
+  }
+}
